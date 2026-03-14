@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Think Silicon Academy | Expert Semiconductor & Embedded Training – Hyderabad</title>
+    <meta name="description" content="Hyderabad's premium training institute for VLSI, SoC, Embedded C, and RTOS. Expert-led courses by Narayana Raju S with guaranteed placement support.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+
+    <!-- Discount Banner -->
+    <div class="discount-banner">
+        🎉 20% OFF on all courses this month! Limited seats — <a href="contact.html" style="color:#020617;font-weight:800;text-decoration:underline;">Enroll Now</a>
+    </div>
+
+    <!-- WhatsApp Widget -->
+    <a class="whatsapp-widget" href="https://wa.me/919494812222" target="_blank" rel="noopener" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a class="nav-logo" href="index.html">
+                    <img src="logo.png" alt="Think Silicon Academy" class="nav-logo-img">
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="e-learning.html">E-Learning</a></li>
+                    <li><a href="one-on-one.html">1-1 Training</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-dropdown">
+                        <span class="nav-dropdown-toggle">More <i class="fa-solid fa-chevron-down"></i></span>
+                        <div class="dropdown-menu">
+                            <a href="placements.html"><i class="fa-solid fa-briefcase" style="width:1rem;color:var(--cyan)"></i> Placements</a>
+                            <a href="corporate.html"><i class="fa-solid fa-building" style="width:1rem;color:var(--cyan)"></i> Corporate Training</a>
+                            <hr>
+                            <div class="dropdown-section-title">Courses</div>
+                            <a href="courses.html#hardware">Hardware Fundamentals</a>
+                            <a href="courses.html#embedded-c">Embedded C Programming</a>
+                            <a href="courses.html#rtos">RTOS Concepts</a>
+                            <a href="courses.html#protocols">Protocols & Comm Interfaces</a>
+                            <a href="courses.html#power">Power Management</a>
+                            <a href="courses.html#professionals">Working Professionals</a>
+                            <a href="courses.html#soc">SoC Design</a>
+                            <a href="courses.html#ddr">DDR / LPDDR</a>
+                            <a href="courses.html#nvme">NVMe</a>
+                            <a href="courses.html#scripting">Scripting</a>
+                            <a href="courses.html">View All Courses →</a>
+                        </div>
+                    </li>
+                    <li><a href="contact.html" class="nav-cta">Enroll Now</a></li>
+                </ul>
+
+                <button class="nav-mobile-btn" onclick="toggleMobileMenu()" aria-label="Open menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button class="mobile-menu-close" onclick="closeMobileMenu()"><i class="fa-solid fa-xmark"></i></button>
+        <a href="index.html" onclick="closeMobileMenu()">Home</a>
+        <a href="e-learning.html" onclick="closeMobileMenu()">E-Learning</a>
+        <a href="one-on-one.html" onclick="closeMobileMenu()">1-1 Training</a>
+        <a href="schedule.html" onclick="closeMobileMenu()">Schedule</a>
+        <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+        <div class="mobile-menu-section">Programs</div>
+        <a href="placements.html" onclick="closeMobileMenu()">Placements</a>
+        <a href="corporate.html" onclick="closeMobileMenu()">Corporate Training</a>
+        <div class="mobile-menu-section">Courses</div>
+        <a href="courses.html" onclick="closeMobileMenu()">View All Courses</a>
+        <a href="courses.html#hardware" onclick="closeMobileMenu()">Hardware Fundamentals</a>
+        <a href="courses.html#embedded-c" onclick="closeMobileMenu()">Embedded C</a>
+        <a href="courses.html#rtos" onclick="closeMobileMenu()">RTOS Concepts</a>
+        <a href="courses.html#soc" onclick="closeMobileMenu()">SoC Design</a>
+        <a style="margin-top:1.5rem;padding:1rem;background:var(--cyan);color:#020617;border-radius:12px;font-weight:800;text-align:center;border:none;" href="contact.html" onclick="closeMobileMenu()">Enroll Now</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="hero_silicon_artwork_1773464961066.png" alt="Silicon Background">
+        </div>
+        <div class="container">
+            <div class="hero-content" style="max-width:680px;">
+                <div class="badge reveal">
+                    <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cyan);animation:ping 1.5s cubic-bezier(0,0,0.2,1) infinite;"></span>
+                    Enrolling Now: April 2026 Batch
+                </div>
+                <h1 class="hero-title reveal reveal-delay-1">
+                    Unlock Your Potential with <span class="gradient-text">Expert-Led</span> Courses
+                </h1>
+                <p class="hero-sub reveal reveal-delay-2">
+                    Hyderabad's premier training hub for <strong style="color:#fff">VLSI</strong>, <strong style="color:#fff">SoC Design</strong>, <strong style="color:#fff">Embedded C</strong> & <strong style="color:#fff">RTOS</strong>. Bridge the industry gap in 12 weeks.
+                </p>
+                <div class="hero-actions reveal reveal-delay-3">
+                    <a href="courses.html" class="btn-primary">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="btn-outline" onclick="watchVideo()"><i class="fa-solid fa-circle-play" style="color:var(--cyan)"></i> Watch Demo</button>
+                </div>
+                <div class="hero-stats reveal reveal-delay-4">
+                    <div class="stat-item">
+                        <div class="stat-num">200+</div>
+                        <div class="stat-label">Students Placed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">10+</div>
+                        <div class="stat-label">Years of Expertise</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">15+</div>
+                        <div class="stat-label">Industry Partners</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Practical Focus</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Marquee -->
+    <div class="marquee-section">
+        <p class="marquee-label">Our students placed at top semiconductor companies</p>
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>INTEL</span><span>NVIDIA</span><span>ARM</span><span>QUALCOMM</span><span>AMD</span><span>SAMSUNG</span><span>BROADCOM</span><span>MARVELL</span><span>MEDIATEK</span><span>TI</span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>INTEL</span><span>NVIDIA</span><span>ARM</span><span>QUALCOMM</span><span>AMD</span><span>SAMSUNG</span><span>BROADCOM</span><span>MARVELL</span><span>MEDIATEK</span><span>TI</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Programs Section -->
+    <section class="section">
+        <div class="container">
+            <div style="text-align:center;max-width:600px;margin:0 auto 3.5rem auto;" class="reveal">
+                <span class="section-label">Learning Paths</span>
+                <h2 class="section-title">Choose Your Training Mode</h2>
+                <p class="section-sub" style="margin:1rem auto 0">Whether you learn best one-on-one, through video, or in a corporate program — we have the right path for you.</p>
+            </div>
+            <div class="program-cards">
+                <div class="program-card reveal">
+                    <div style="font-size:2rem;">👨‍🎓</div>
+                    <div>
+                        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:700;color:#fff;margin-bottom:0.5rem;">1-on-1 Mentorship</h3>
+                        <p style="color:var(--slate-400);font-size:0.9rem;line-height:1.7;">Personalized learning plan crafted by Narayana Raju S. Daily feedback, custom assignments, and career guidance from basics to job-ready.</p>
+                    </div>
+                    <a href="one-on-one.html" class="btn-outline" style="align-self:flex-start;padding:0.6rem 1.4rem;font-size:0.85rem;">Learn More</a>
+                </div>
+                <div class="program-card featured reveal reveal-delay-1">
+                    <div style="font-size:2rem;">💻</div>
+                    <div>
+                        <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+                            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:700;color:#fff;">E-Learning</h3>
+                            <span class="tag">Most Popular</span>
+                        </div>
+                        <p style="color:var(--slate-400);font-size:0.9rem;line-height:1.7;">Professional video library, interactive labs, and weekly live doubt-clearing sessions. Learn at your own pace with structured milestones.</p>
+                    </div>
+                    <a href="e-learning.html" class="btn-primary" style="align-self:flex-start;padding:0.6rem 1.4rem;font-size:0.85rem;">Learn More</a>
+                </div>
+                <div class="program-card reveal reveal-delay-2">
+                    <div style="font-size:2rem;">🏢</div>
+                    <div>
+                        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:700;color:#fff;margin-bottom:0.5rem;">Corporate Training</h3>
+                        <p style="color:var(--slate-400);font-size:0.9rem;line-height:1.7;">Scalable training programs for R&D teams. Tailored curriculum covering Semiconductor, Embedded, and SoC domains for industry engineers.</p>
+                    </div>
+                    <a href="corporate.html" class="btn-outline" style="align-self:flex-start;padding:0.6rem 1.4rem;font-size:0.85rem;">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Preview -->
+    <section class="section" style="background:rgba(255,255,255,0.018);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+        <div class="container">
+            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:3rem;" class="reveal">
+                <div>
+                    <span class="section-label">Technical Curriculum</span>
+                    <h2 class="section-title">Our Course Catalog</h2>
+                </div>
+                <a href="courses.html" class="btn-outline" style="flex-shrink:0;">View All Courses <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="course-grid">
+                <a class="course-card reveal" href="courses.html#hardware">
+                    <div class="course-icon" style="background:rgba(34,211,238,0.12);"><i class="fa-solid fa-microchip" style="color:var(--cyan)"></i></div>
+                    <div class="course-name">Hardware Fundamentals</div>
+                    <div class="course-desc">Digital logic, number systems, Boolean algebra, combinational & sequential circuits, and FPGA basics.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-1" href="courses.html#embedded-c">
+                    <div class="course-icon" style="background:rgba(129,140,248,0.12);"><i class="fa-solid fa-code" style="color:var(--indigo)"></i></div>
+                    <div class="course-name">Embedded C Programming</div>
+                    <div class="course-desc">Pro-level C for microcontrollers, memory-mapped I/O, bit manipulation, linker scripts, and startup code.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-2" href="courses.html#rtos">
+                    <div class="course-icon" style="background:rgba(251,146,60,0.12);"><i class="fa-solid fa-layer-group" style="color:#fb923c"></i></div>
+                    <div class="course-name">RTOS Concepts</div>
+                    <div class="course-desc">Task scheduling, semaphores, mutexes, message queues, FreeRTOS hands-on, and priority inversion.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-3" href="courses.html#soc">
+                    <div class="course-icon" style="background:rgba(34,211,238,0.12);"><i class="fa-solid fa-cpu" style="color:var(--cyan)"></i></div>
+                    <div class="course-name">SoC Design & RTL</div>
+                    <div class="course-desc">Verilog, SystemVerilog, RTL coding, synthesis, STA, RISC-V processor design, and floorplanning.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal" href="courses.html#protocols">
+                    <div class="course-icon" style="background:rgba(168,85,247,0.12);"><i class="fa-solid fa-network-wired" style="color:#a855f7"></i></div>
+                    <div class="course-name">Protocols & Comm Interfaces</div>
+                    <div class="course-desc">I2C, SPI, UART, CAN, USB, PCIe – from fundamentals to protocol debug with hardware analyzers.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-1" href="courses.html#power">
+                    <div class="course-icon" style="background:rgba(251,191,36,0.12);"><i class="fa-solid fa-bolt" style="color:#fbbf24"></i></div>
+                    <div class="course-name">Power Management</div>
+                    <div class="course-desc">Low-power design techniques, DVFS, power domains, retention strategies, and PMU architectures.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-2" href="courses.html#ddr">
+                    <div class="course-icon" style="background:rgba(34,211,238,0.12);"><i class="fa-solid fa-memory" style="color:var(--cyan)"></i></div>
+                    <div class="course-name">DDR / LPDDR Interfaces</div>
+                    <div class="course-desc">DDR4/5, LPDDR4/5 protocol, memory controller design, timing analysis, and signal integrity basics.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a class="course-card reveal reveal-delay-3" href="courses.html#nvme">
+                    <div class="course-icon" style="background:rgba(129,140,248,0.12);"><i class="fa-solid fa-hard-drive" style="color:var(--indigo)"></i></div>
+                    <div class="course-name">NVMe & Storage Interfaces</div>
+                    <div class="course-desc">NVMe command sets, admin/IO queues, NVM Express over PCIe, and storage firmware fundamentals.</div>
+                    <span class="course-link">Details <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Playground -->
+    <section class="section">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;" class="two-col-grid">
+                <div class="reveal">
+                    <span class="section-label">Hands-On Learning</span>
+                    <h2 class="section-title">Live RTL Simulation Playground</h2>
+                    <p class="section-sub">Experience real VLSI workflow — compile, simulate, and debug RTL instantly. Our platform gives you industry-grade EDA tool experience from day one.</p>
+                    <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:2rem;">
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <div><strong style="color:#fff;font-size:0.9rem;">RTL Engine</strong><p style="color:var(--slate-500);font-size:0.82rem;margin-top:0.15rem;">Real-time Verilog & SystemVerilog simulation.</p></div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-terminal"></i></div>
+                            <div><strong style="color:#fff;font-size:0.9rem;">Embedded C Debugger</strong><p style="color:var(--slate-500);font-size:0.82rem;margin-top:0.15rem;">Step-through debugging with register inspection.</p></div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-wave-square"></i></div>
+                            <div><strong style="color:#fff;font-size:0.9rem;">Waveform Viewer</strong><p style="color:var(--slate-500);font-size:0.82rem;margin-top:0.15rem;">VCD waveform viewer with timing analysis.</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal reveal-delay-2">
+                    <div class="playground-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot" style="background:#ef4444;"></span>
+                            <span class="terminal-dot" style="background:#f59e0b;"></span>
+                            <span class="terminal-dot" style="background:#10b981;"></span>
+                            <span style="margin-left:auto;font-size:0.72rem;color:var(--slate-600);font-weight:600;letter-spacing:0.1em;">SIMULATION TERMINAL v2.0</span>
+                        </div>
+                        <div class="terminal-body" id="playground-output">
+                            <p style="color:var(--slate-600);">// System online. Ready for simulation.</p>
+                            <p style="color:var(--slate-600);">module alu_top (</p>
+                            <p style="color:var(--slate-600);">&nbsp;&nbsp;input clk, rst_n,</p>
+                            <p style="color:var(--slate-600);">&nbsp;&nbsp;input [7:0] a, b,</p>
+                            <p style="color:var(--slate-600);">&nbsp;&nbsp;output reg [7:0] y</p>
+                            <p style="color:var(--slate-600);">);</p>
+                        </div>
+                        <div style="padding:1rem;">
+                            <button id="simulate-btn" class="btn-primary" style="width:100%;justify-content:center;border-radius:10px;padding:0.85rem;">
+                                <i class="fa-solid fa-bolt"></i> RUN SIMULATION
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery – Life @ Academy -->
+    <section class="section" style="background:rgba(255,255,255,0.018);border-top:1px solid var(--border);border-bottom:1px solid var(--border);" id="gallery">
+        <div class="container">
+            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:3rem;" class="reveal">
+                <div>
+                    <span class="section-label">Behind the Scenes</span>
+                    <h2 class="section-title">Life @ Academy</h2>
+                </div>
+                <p style="color:var(--slate-500);max-width:340px;font-style:italic;border-left:2px solid var(--cyan);padding-left:1rem;font-size:0.9rem;line-height:1.7;">"Where theory meets silicon. Practical work, live debugging, and expert mentorship every day."</p>
+            </div>
+            <div class="gallery-grid reveal">
+                <div class="gallery-item large">
+                    <img src="gallery4.jpg" alt="Classroom lecture session at Think Silicon Academy">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery1.jpg" alt="Large lab session with students working on hardware">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery3.jpg" alt="Students working on circuit boards in hardware lab">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery2.jpg" alt="Girls doing hands-on hardware lab work">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery1.jpg" alt="Embedded systems training in progress">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder / About -->
+    <section class="section">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:center;" class="two-col-grid">
+                <div class="reveal">
+                    <div class="founder-img">
+                        <img src="founder.jpg" alt="Narayana Raju S - Founder">
+                        <div style="position:absolute;bottom:0;left:0;right:0;padding:1.75rem;background:linear-gradient(to top, rgba(5,11,24,1), transparent);">
+                            <p style="font-family:'Space Grotesk',sans-serif;font-weight:800;color:#fff;font-size:1.25rem;">Narayana Raju S</p>
+                            <p style="color:var(--cyan);font-size:0.72rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;margin-top:0.25rem;">Founder & Lead Coach</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal reveal-delay-2">
+                    <span class="section-label">About the Founder</span>
+                    <h2 class="section-title">Transforming Careers. One Student at a Time.</h2>
+                    <div style="display:flex;flex-direction:column;gap:1rem;margin-top:1.5rem;color:var(--slate-400);font-size:0.95rem;line-height:1.8;">
+                        <p>With over <strong style="color:#fff">10 years of industry experience</strong> in Semiconductor and Embedded Systems, Narayana Raju S founded Think Silicon Academy with a single mission: to bridge the industry-academia gap for engineering students — especially those from small towns and tier-2 colleges.</p>
+                        <p>At Think Silicon Academy, we believe education is the key to unlocking a brighter future for all. Our programs are rooted in <strong style="color:#fff">practical, real-world training</strong> that companies actually demand.</p>
+                        <p>We are committed to providing <strong style="color:#fff">equal opportunities</strong> to students of all backgrounds who have the passion and drive to enter the semiconductor industry.</p>
+                    </div>
+                    <div style="display:flex;gap:2rem;margin-top:2rem;padding-top:2rem;border-top:1px solid var(--border);">
+                        <div><div class="stat-num">200+</div><div class="stat-label">Alumni Placed</div></div>
+                        <div><div class="stat-num">10+</div><div class="stat-label">Years Exp</div></div>
+                        <div><div class="stat-num">15+</div><div class="stat-label">Partners</div></div>
+                    </div>
+                    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;">
+                        <a href="contact.html" class="btn-primary">Enroll Now</a>
+                        <a href="tel:+919494812222" class="btn-outline"><i class="fa-solid fa-phone"></i> +91 94948 12222</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission / Why Us -->
+    <section class="section" style="background:rgba(34,211,238,0.04);border-top:1px solid rgba(34,211,238,0.1);border-bottom:1px solid rgba(34,211,238,0.1);">
+        <div class="container">
+            <div style="text-align:center;max-width:640px;margin:0 auto 3rem auto;" class="reveal">
+                <span class="section-label">Our Mission</span>
+                <h2 class="section-title">Why Think Silicon Academy?</h2>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;">
+                <div class="glass-card reveal" style="padding:1.75rem;text-align:center;">
+                    <i class="fa-solid fa-flask" style="font-size:1.75rem;color:var(--cyan);margin-bottom:1rem;display:block;"></i>
+                    <h4 style="font-weight:700;color:#fff;margin-bottom:0.5rem;">100% Practical</h4>
+                    <p style="color:var(--slate-500);font-size:0.85rem;line-height:1.6;">Every concept is reinforced with real hardware and live tool-based labs.</p>
+                </div>
+                <div class="glass-card reveal reveal-delay-1" style="padding:1.75rem;text-align:center;">
+                    <i class="fa-solid fa-person-chalkboard" style="font-size:1.75rem;color:var(--cyan);margin-bottom:1rem;display:block;"></i>
+                    <h4 style="font-weight:700;color:#fff;margin-bottom:0.5rem;">Expert Mentorship</h4>
+                    <p style="color:var(--slate-500);font-size:0.85rem;line-height:1.6;">Direct 1-on-1 sessions with an industry professional — not just tutorials.</p>
+                </div>
+                <div class="glass-card reveal reveal-delay-2" style="padding:1.75rem;text-align:center;">
+                    <i class="fa-solid fa-briefcase" style="font-size:1.75rem;color:var(--cyan);margin-bottom:1rem;display:block;"></i>
+                    <h4 style="font-weight:700;color:#fff;margin-bottom:0.5rem;">Placement Support</h4>
+                    <p style="color:var(--slate-500);font-size:0.85rem;line-height:1.6;">Resume prep, mock interviews, and direct referrals to our partner companies.</p>
+                </div>
+                <div class="glass-card reveal reveal-delay-3" style="padding:1.75rem;text-align:center;">
+                    <i class="fa-solid fa-location-dot" style="font-size:1.75rem;color:var(--cyan);margin-bottom:1rem;display:block;"></i>
+                    <h4 style="font-weight:700;color:#fff;margin-bottom:0.5rem;">Based in Hyderabad</h4>
+                    <p style="color:var(--slate-500);font-size:0.85rem;line-height:1.6;">Located in Manikonda — the heart of Hyderabad's tech corridor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;" class="two-col-grid">
+                <div class="reveal">
+                    <span class="section-label">Find Us</span>
+                    <h2 class="section-title">Visit Our Academy</h2>
+                    <p class="section-sub">Come see our world-class training facility in person and meet the team.</p>
+                    <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem;">
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div style="color:var(--slate-300);font-size:0.9rem;">#Plot No. 8,9,10, 4th Floor, Puppalaguda, Rajendranagar, Manikonda, Hyderabad – 500089</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div><a href="tel:+919494812222" style="color:var(--slate-300);font-size:0.9rem;text-decoration:none;">+91 94948 12222</a></div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div><a href="https://wa.me/919494812222" style="color:var(--slate-300);font-size:0.9rem;text-decoration:none;">WhatsApp Us</a></div>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/yourlink" target="_blank" class="btn-primary" style="margin-top:2rem;">
+                        <i class="fa-solid fa-map-location-dot"></i> Get Directions
+                    </a>
+                </div>
+                <div class="reveal reveal-delay-2">
+                    <div style="border-radius:1.5rem;overflow:hidden;border:1px solid var(--border);aspect-ratio:4/3;background:var(--bg-card);display:flex;align-items:center;justify-content:center;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.4!2d78.3893!3d17.3850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzA1LjYiTiA3OMKwMjMnMjEuNSJF!5e0!3m2!1sen!2sin!4v1!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;min-height:300px;" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section" id="enroll" style="background:rgba(255,255,255,0.018);border-top:1px solid var(--border);">
+        <div class="container">
+            <div style="max-width:680px;margin:0 auto;" class="reveal">
+                <div style="text-align:center;margin-bottom:2.5rem;">
+                    <span class="section-label">Get Started</span>
+                    <h2 class="section-title">Begin Your Journey Today</h2>
+                    <p class="section-sub" style="margin:1rem auto 0;max-width:480px;">Limited slots for the April 2026 batch. Fill out the form and we'll reach out within 24 hours.</p>
+                </div>
+                <div class="contact-form">
+                    <form data-contact style="display:flex;flex-direction:column;gap:1.25rem;">
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;" class="form-grid">
+                            <div>
+                                <label class="form-label">Full Name</label>
+                                <input class="form-input" type="text" placeholder="John Doe" required>
+                            </div>
+                            <div>
+                                <label class="form-label">Phone Number</label>
+                                <input class="form-input" type="tel" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="form-label">Email Address</label>
+                            <input class="form-input" type="email" placeholder="john@example.com" required>
+                        </div>
+                        <div>
+                            <label class="form-label">Interested Program</label>
+                            <select class="form-input">
+                                <option value="">Select a program…</option>
+                                <option>1-on-1 Mentorship</option>
+                                <option>E-Learning</option>
+                                <option>Corporate Training</option>
+                                <option>Hardware Fundamentals</option>
+                                <option>Embedded C Programming</option>
+                                <option>RTOS Concepts</option>
+                                <option>SoC Design & RTL</option>
+                                <option>DDR / LPDDR</option>
+                                <option>NVMe & Storage</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="form-label">Your Background (optional)</label>
+                            <textarea class="form-input" rows="3" placeholder="Tell us about your current role or academic background…" style="resize:vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="justify-content:center;padding:1rem;border-radius:12px;font-size:1rem;width:100%;">Submit Enrollment Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="nav-logo" href="index.html" style="margin-bottom:1.25rem;display:inline-flex;">
+                        <img src="logo.png" alt="Think Silicon Academy" class="nav-logo-img">
+                    </a>
+                    <p style="color:var(--slate-600);font-size:0.88rem;line-height:1.7;max-width:280px;margin-top:0.75rem;">Hyderabad's premier semiconductor and embedded systems training institute. Manikonda, Hyderabad – 500089.</p>
+                    <div style="display:flex;gap:1rem;margin-top:1.25rem;">
+                        <a href="https://linkedin.com" target="_blank" style="color:var(--slate-600);font-size:1.2rem;transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--slate-600)'"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://wa.me/919494812222" target="_blank" style="color:var(--slate-600);font-size:1.2rem;transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--slate-600)'"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://youtube.com" target="_blank" style="color:var(--slate-600);font-size:1.2rem;transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--slate-600)'"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-heading">Navigation</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="e-learning.html">E-Learning</a></li>
+                        <li><a href="one-on-one.html">1-1 Training</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Programs</div>
+                    <ul class="footer-links">
+                        <li><a href="placements.html">Placements</a></li>
+                        <li><a href="corporate.html">Corporate Training</a></li>
+                        <li><a href="courses.html">Course Catalog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Contact</div>
+                    <ul class="footer-links">
+                        <li><a href="tel:+919494812222">+91 94948 12222</a></li>
+                        <li><a href="https://wa.me/919494812222">WhatsApp</a></li>
+                        <li><a href="contact.html">Get Directions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Think Silicon Academy. All rights reserved.</p>
+                <div style="display:flex;gap:1.5rem;">
+                    <a href="#" style="color:var(--slate-600);text-decoration:none;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--slate-600)'">Privacy</a>
+                    <a href="#" style="color:var(--slate-600);text-decoration:none;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--slate-600)'">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div style="width:64px;height:64px;background:linear-gradient(135deg,var(--cyan),var(--indigo));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.75rem;margin:0 auto 1.5rem auto;">✓</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:800;color:#fff;margin-bottom:0.75rem;">Enrollment Received!</h3>
+            <p style="color:var(--slate-400);font-size:0.95rem;line-height:1.7;margin-bottom:2rem;">Thank you! Narayana's team will contact you on WhatsApp within 24 hours to confirm your slot.</p>
+            <button onclick="closeModal()" class="btn-primary" style="width:100%;justify-content:center;">Continue</button>
+        </div>
+    </div>
+
+    <!-- Responsive grid fix -->
+    <style>
+        @media (max-width: 768px) {
+            .two-col-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
+            .form-grid { grid-template-columns: 1fr !important; }
+        }
+        @keyframes ping {
+            75%, 100% { transform: scale(2); opacity: 0; }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
